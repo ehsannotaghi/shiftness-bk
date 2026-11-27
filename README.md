@@ -1,3 +1,6 @@
+> ⚠️ **Legacy MVP — no longer in use.**
+> This is the backend of an early Shiftness MVP (React Native front end + PHP back end), kept for reference only. The current Shiftness platform is a separate codebase built with React, TypeScript and Node.js.
+
 # Shiftness PHP Backend API
 
 A PHP backend API for retrieving and managing users from a PostgreSQL database.
@@ -13,10 +16,7 @@ composer install
 2. **Database Connection**
    The `.env` file contains your PostgreSQL credentials:
 
-- Host: `dpg-d4hl4np5pdvs739ae7g0-a`
-- Port: `5432`
-- Database: `shiftness_db`
-- User: `shiftness_db_user`
+- Set `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` in a local `.env` file (never commit it).
 
 3. **Database Schema**
    Make sure your PostgreSQL database has the following `users` table:
