@@ -8,7 +8,7 @@ services:
     environment:
       POSTGRES_DB: shiftness_db
       POSTGRES_USER: shiftness_db_user
-      POSTGRES_PASSWORD: mX10R716zy0oPItryL8w2pj2lix7Z9r6
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
     ports:
       - "5432:5432"
     volumes:
@@ -40,7 +40,7 @@ services:
       DB_PORT: 5432
       DB_NAME: shiftness_db
       DB_USER: shiftness_db_user
-      DB_PASSWORD: mX10R716zy0oPItryL8w2pj2lix7Z9r6
+      DB_PASSWORD: ${DB_PASSWORD}
     networks:
       - shiftness_network
 
